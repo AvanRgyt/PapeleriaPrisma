@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos - Papelería Prisma</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header class="header">
+        <img src="img/PP.png" alt="Logo Papelería Prisma" class="logo">
+
+        <div class="titulo">
+            <h1>PAPELERÍA PRISMA</h1>
+            <p>Todo para tus ideas</p>
+        </div>
+    </header>
+
+    <nav class="nav">
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="pedidos.html">Pedidos</a>
+    </nav>
+
+    <main class="contenedor">
+
+        <h2>Nuestros productos</h2>
+
+        <section class="catalogo">
+
+            <div class="producto">
+                <img src="img/producto01.png" alt="Cuaderno profesional">
+                <h3>Cuaderno profesional</h3>
+                <span>$45</span>
+                <label for="cantidad01">Cantidad:</label>
+                <input type="number" id="cantidad01" class="cantidad-producto" min="1" max="99" value="1">
+                <button onclick="agregarCarrito(this)">Agregar al carrito</button>
+            </div>
+
+            <div class="producto">
+                <img src="img/producto02.jpg" alt="Libreta italiana">
+                <h3>Libreta italiana</h3>
+                <span>$30</span>
+                <label for="cantidad02">Cantidad:</label>
+                <input type="number" id="cantidad02" class="cantidad-producto" min="1" max="99" value="1">
+                <button onclick="agregarCarrito(this)">Agregar al carrito</button>
+            </div>
+
+            <div class="producto">
+                <img src="img/producto03.jpg" alt="Cuaderno cuadro chico">
+                <h3>Cuaderno cuadro chico</h3>
+                <span>$38</span>
+                <label for="cantidad03">Cantidad:</label>
+                <input type="number" id="cantidad03" class="cantidad-producto" min="1" max="99" value="1">
+                <button onclick="agregarCarrito(this)">Agregar al carrito</button>
+            </div>
+
+            <div class="producto">
+                <img src="img/producto04.webp" alt="Cuaderno cuadro grande">
+                <h3>Cuaderno cuadro grande</h3>
+                <span>$38</span>
+                <label for="cantidad04">Cantidad:</label>
+                <input type="number" id="cantidad04" class="cantidad-producto" min="1" max="99" value="1">
+                <button onclick="agregarCarrito(this)">Agregar al carrito</button>
+            </div>
+
+            <div class="producto">
+                <img src="img/producto05.png" alt="Block de notas">
+                <h3>Block de notas</h3>
+                <span>$25</span>
+                <label for="cantidad05">Cantidad:</label>
+                <input type="number" id="cantidad05" class="cantidad-producto" min="1" max="99" value="1">
+                <button onclick="agregarCarrito(this)">Agregar al carrito</button>
+            </div>
+
+            <div class="producto">
+                <img src="img/producto06.jpg" alt="Agenda escolar">
+                <h3>Agenda escolar</h3>
+                <span>$65</span>
+                <label for="cantidad06">Cantidad:</label>
+                <input type="number" id="cantidad06" class="cantidad-producto" min="1" max="99" value="1">
+                <button onclick="agregarCarrito(this)">Agregar al carrito</button>
+            </div>
+
+            <div class="producto">
+                <img src="img/producto07.jpg" alt="Bolígrafo azul">
+                <h3>Bolígrafo azul</h3>
+                <span>$8</span>
+                <label for="cantidad07">Cantidad:</label>
+                <input type="number" id="cantidad07" class="cantidad-producto" min="1" max="99" value="1">
+                <button onclick="agregarCarrito(this)">Agregar al carrito</button>
+            </div>
+
+            <div class="producto">
+                <img src="img/producto08.jpg" alt="Bolígrafo negro">
+                <h3>Bolígrafo negro</h3>
+                <span>$8</span>
+                <label for="cantidad08">Cantidad:</label>
+                <input type="number" id="cantidad08" class="cantidad-producto" min="1" max="99" value="1">
+                <button onclick="agregarCarrito(this)">Agregar al carrito</button>
+            </div>
+
+            <div class="producto">
+                <img src="img/producto09.jpg" alt="Lápiz HB">
+                <h3>Lápiz HB</h3>
+                <span>$6</span>
+                <label for="cantidad09">Cantidad:</label>
+                <input type="number" id="cantidad09" class="cantidad-producto" min="1" max="99" value="1">
+                <button onclick="agregarCarrito(this)">Agregar al carrito</button>
+            </div>
+
+            <div class="producto">
+                <img src="img/producto10.jpg" alt="Portaminas">
+                <h3>Portaminas</h3>
+                <span>$20</span>
+                <label for="cantidad10">Cantidad:</label>
+                <input type="number" id="cantidad10" class="cantidad-producto" min="1" max="99" value="1">
+                <button onclick="agregarCarrito(this)">Agregar al carrito</button>
+            </div>
+
+            <div class="producto">
+                <img src="img/producto11.webp" alt="Goma de borrar">
+                <h3>Goma de borrar</h3>
+                <span>$7</span>
+                <label for="cantidad11">Cantidad:</label>
+                <input type="number" id="cantidad11" class="cantidad-producto" min="1" max="99" value="1">
+                <button onclick="agregarCarrito(this)">Agregar al carrito</button>
+            </div>
+
+            <div class="producto">
+                <img src="img/producto12.webp" alt="Sacapuntas">
+                <h3>Sacapuntas</h3>
+                <span>$10</span>
+                <label for="cantidad12">Cantidad:</label>
+                <input type="number" id="cantidad12" class="cantidad-producto" min="1" max="99" value="1">
+                <button onclick="agregarCarrito(this)">Agregar al carrito</button>
+            </div>
+
+            <div class="producto">
+                <img src="img/producto13.webp" alt="Caja de colores">
+                <h3>Caja de colores</h3>
+                <span>$35</span>
+                <label for="cantidad13">Cantidad:</label>
+                <input type="number" id="cantidad13" class="cantidad-producto" min="1" max="99" value="1">
+                <button onclick="agregarCarrito(this)">Agregar al carrito</button>
+            </div>
+
+            <div class="producto">
+                <img src="img/producto14.webp" alt="Plumones">
+                <h3>Plumones</h3>
+                <span>$42</span>
+                <label for="cantidad14">Cantidad:</label>
+                <input type="number" id="cantidad14" class="cantidad-producto" min="1" max="99" value="1">
+                <button onclick="agregarCarrito(this)">Agregar al carrito</button>
+            </div>
+
+            <div class="producto">
+                <img src="img/producto15.png" alt="Marcatextos">
+                <h3>Marcatextos</h3>
+                <span>$12</span>
+                <label for="cantidad15">Cantidad:</label>
+                <input type="number" id="cantidad15" class="cantidad-producto" min="1" max="99" value="1">
+                <button onclick="agregarCarrito(this)">Agregar al carrito</button>
+            </div>
+
+            <div class="producto">
+                <img src="img/producto16.jpg" alt="Crayones">
+                <h3>Crayones</h3>
+                <span>$28</span>
+                <label for="cantidad16">Cantidad:</label>
+                <input type="number" id="cantidad16" class="cantidad-producto" min="1" max="99" value="1">
+                <button onclick="agregarCarrito(this)">Agregar al carrito</button>
+            </div>
+
+            <div class="producto">
+                <img src="img/producto17.jpg" alt="Acuarelas">
+                <h3>Acuarelas</h3>
+                <span>$32</span>
+                <label for="cantidad17">Cantidad:</label>
+                <input type="number" id="cantidad17" class="cantidad-producto" min="1" max="99" value="1">
+                <button onclick="agregarCarrito(this)">Agregar al carrito</button>
+            </div>
+
+            <div class="producto">
+                <img src="img/producto18.jpg" alt="Pinceles">
+                <h3>Pinceles</h3>
+                <span>$25</span>
+                <label for="cantidad18">Cantidad:</label>
+                <input type="number" id="cantidad18" class="cantidad-producto" min="1" max="99" value="1">
+                <button onclick="agregarCarrito(this)">Agregar al carrito</button>
+            </div>
+
+            <div class="producto">
+                <img src="img/producto19.webp" alt="Tijeras">
+                <h3>Tijeras</h3>
+                <span>$18</span>
+                <label for="cantidad19">Cantidad:</label>
+                <input type="number" id="cantidad19" class="cantidad-producto" min="1" max="99" value="1">
+                <button onclick="agregarCarrito(this)">Agregar al carrito</button>
+            </div>
+
+            <div class="producto">
+                <img src="img/producto20.webp" alt="Pegamento en barra">
+                <h3>Pegamento en barra</h3>
+                <span>$15</span>
+                <label for="cantidad20">Cantidad:</label>
+                <input type="number" id="cantidad20" class="cantidad-producto" min="1" max="99" value="1">
+                <button onclick="agregarCarrito(this)">Agregar al carrito</button>
+            </div>
+
+            <div class="producto">
+                <img src="img/producto21.png" alt="Folder tamaño carta">
+                <h3>Folder tamaño carta</h3>
+                <span>$9</span>
+                <label for="cantidad21">Cantidad:</label>
+                <input type="number" id="cantidad21" class="cantidad-producto" min="1" max="99" value="1">
+                <button onclick="agregarCarrito(this)">Agregar al carrito</button>
+            </div>
+
+            <div class="producto">
+                <img src="img/producto22.webp" alt="Regla de 30 cm">
+                <h3>Regla de 30 cm</h3>
+                <span>$12</span>
+                <label for="cantidad22">Cantidad:</label>
+                <input type="number" id="cantidad22" class="cantidad-producto" min="1" max="99" value="1">
+                <button onclick="agregarCarrito(this)">Agregar al carrito</button>
+            </div>
+
+            <div class="producto">
+                <img src="img/producto23.webp" alt="Engrapadora">
+                <h3>Engrapadora</h3>
+                <span>$55</span>
+                <label for="cantidad23">Cantidad:</label>
+                <input type="number" id="cantidad23" class="cantidad-producto" min="1" max="99" value="1">
+                <button onclick="agregarCarrito(this)">Agregar al carrito</button>
+            </div>
+
+            <div class="producto">
+                <img src="img/producto24.jpg" alt="Mochila escolar">
+                <h3>Mochila escolar</h3>
+                <span>$250</span>
+                <label for="cantidad24">Cantidad:</label>
+                <input type="number" id="cantidad24" class="cantidad-producto" min="1" max="99" value="1">
+                <button onclick="agregarCarrito(this)">Agregar al carrito</button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <button type="button" class="pestana-carrito" onclick="mostrarCarrito()">
+        Mi carrito (<span id="contador">0</span>)
+    </button>
+
+    <aside class="panel-carrito" id="panel-carrito">
+
+        <div class="carrito-encabezado">
+            <h3>Mi carrito</h3>
+            <button type="button" class="cerrar-carrito" onclick="mostrarCarrito()">×</button>
+        </div>
+
+        <ul id="lista-carrito"></ul>
+
+        <p class="total">
+            Total: $<span id="total-carrito">0.00</span>
+        </p>
+
+        <button type="button" class="btn-pagar" onclick="continuarPedido()">Realizar pago</button>
+
+        <button type="button" class="btn-vaciar" onclick="vaciarCarrito()">
+            Vaciar carrito
+        </button>
+
+    </aside>
+
+    <footer class="footer">
+
+        <div class="footer-contenido">
+
+            <div>
+                <h3>Contacto</h3>
+                <p>Teléfono: +525513658595</p>
+                <p>Teléfono: +525575568886</p>
+                <p>Teléfono: +525528090024</p>
+                <p>Correo: papeleriaprisma16@gmail.com</p>
+            </div>
+
+            <div>
+                <h3>Redes sociales</h3>
+                <p><a href="https://www.instagram.com/prismapapeleria15?srtk=MTFoa2cyd3hncDE1ag==" target="_blank">Instagram</a></p>
+                <p><a href="https://www.tiktok.com/@papeleria.prisma8?_r=1&_t=ZS-9AclWwxuMvn" target="_blank">TikTok</a></p>
+                <p><a href="https://www.facebook.com/share/1F4oGDKamX/" target="_blank">Facebook</a></p>
+            </div>
+
+        </div>
+
+        <p class="copyright">© 2026 Papelería Prisma. Todos los derechos reservados.</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

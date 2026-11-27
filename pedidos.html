@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedidos - Papelería Prisma</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header class="header">
+        <img src="img/PP.png" alt="Logo Papelería Prisma" class="logo">
+
+        <div class="titulo">
+            <h1>PAPELERÍA PRISMA</h1>
+            <p>Todo para tus ideas</p>
+        </div>
+    </header>
+
+    <nav class="nav">
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="pedidos.html">Pedidos</a>
+    </nav>
+
+    <main>
+
+        <form action="proceso.php" method="post" id="formulario-pedido">
+
+            <section class="form-pedido">
+
+                <h2>Realiza tu pedido</h2>
+
+                <p class="descripcion">
+                    Completa tus datos y agrega los productos que deseas solicitar.
+                </p>
+
+                <label for="nombre">Nombre completo</label>
+                <input class="controls" type="text" name="nombre" id="nombre"
+                    placeholder="Ingresa tu nombre" required>
+
+                <label for="correo">Correo electrónico</label>
+                <input class="controls" type="email" name="correo" id="correo"
+                    placeholder="Ingresa tu correo" required>
+
+                <label for="telefono">Número de teléfono</label>
+                <input class="controls" type="tel" name="telefono" id="telefono"
+                    placeholder="Ingresa tu teléfono" required>
+
+                <div class="seccion-productos">
+
+                    <h3>Productos que deseas solicitar</h3>
+
+                    <label for="producto">Producto</label>
+
+                    <select class="controls" id="producto">
+                        <option value="">Selecciona un producto</option>
+                        <option value="Cuaderno profesional" data-precio="45">Cuaderno profesional - $45</option>
+                        <option value="Libreta italiana" data-precio="30">Libreta italiana - $30</option>
+                        <option value="Cuaderno cuadro chico" data-precio="38">Cuaderno cuadro chico - $38</option>
+                        <option value="Cuaderno cuadro grande" data-precio="38">Cuaderno cuadro grande - $38</option>
+                        <option value="Block de notas" data-precio="25">Block de notas - $25</option>
+                        <option value="Agenda escolar" data-precio="65">Agenda escolar - $65</option>
+                        <option value="Bolígrafo azul" data-precio="8">Bolígrafo azul - $8</option>
+                        <option value="Bolígrafo negro" data-precio="8">Bolígrafo negro - $8</option>
+                        <option value="Lápiz HB" data-precio="6">Lápiz HB - $6</option>
+                        <option value="Portaminas" data-precio="20">Portaminas - $20</option>
+                        <option value="Goma de borrar" data-precio="7">Goma de borrar - $7</option>
+                        <option value="Sacapuntas" data-precio="10">Sacapuntas - $10</option>
+                        <option value="Caja de colores" data-precio="35">Caja de colores - $35</option>
+                        <option value="Plumones" data-precio="42">Plumones - $42</option>
+                        <option value="Marcatextos" data-precio="12">Marcatextos - $12</option>
+                        <option value="Crayones" data-precio="28">Crayones - $28</option>
+                        <option value="Acuarelas" data-precio="32">Acuarelas - $32</option>
+                        <option value="Pinceles" data-precio="25">Pinceles - $25</option>
+                        <option value="Tijeras" data-precio="18">Tijeras - $18</option>
+                        <option value="Pegamento en barra" data-precio="15">Pegamento en barra - $15</option>
+                        <option value="Folder tamaño carta" data-precio="9">Folder tamaño carta - $9</option>
+                        <option value="Regla de 30 cm" data-precio="12">Regla de 30 cm - $12</option>
+                        <option value="Engrapadora" data-precio="55">Engrapadora - $55</option>
+                        <option value="Mochila escolar" data-precio="250">Mochila escolar - $250</option>
+                    </select>
+
+                    <label for="cantidad">Cantidad</label>
+
+                    <div class="agregar-producto">
+                        <input class="controls" type="number" id="cantidad"
+                            min="1" max="99" step="1" value="1">
+
+                        <button type="button" class="boton-agregar" onclick="agregarProducto()">
+                            Agregar
+                        </button>
+                    </div>
+
+                </div>
+
+                <div class="resumen-pedido">
+
+                    <h3>Productos de tu pedido</h3>
+
+                    <p id="pedido-vacio">Todavía no has agregado productos.</p>
+
+                    <ul id="lista-pedido"></ul>
+
+                    <p class="total-pedido">
+                        Total: $<span id="total-pedido">0.00</span>
+                    </p>
+
+                </div>
+
+                <input type="hidden" name="pedido" id="pedido">
+
+                <label for="comentarios">Comentarios adicionales</label>
+                <textarea class="controls comentarios" name="comentarios"
+                    id="comentarios"
+                    placeholder="Escribe alguna indicación sobre tu pedido"></textarea>
+
+                <button type="submit" class="botons">
+                    Enviar pedido
+                </button>
+
+                <p class="regreso">
+                    <a href="productos.html">Volver a productos</a>
+                </p>
+
+            </section>
+
+        </form>
+
+    </main>
+
+    <footer class="footer">
+
+        <div class="footer-contenido">
+
+            <div class="footer-contacto">
+                <h3>Contacto</h3>
+                <p>+525513658595</p>
+                <p>+525575568886</p>
+                <p>+525528090024</p>
+                <p>Correo: papeleriaprisma16@gmail.com</p>
+            </div>
+
+            <div class="footer-redes">
+                <h3>Redes sociales</h3>
+                <a href="https://www.instagram.com/prismapapeleria15?srtk=MTFoa2cyd3hncDE1ag==" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a href="https://www.tiktok.com/@papeleria.prisma8?_r=1&_t=ZS-9AclWwxuMvn" target="_blank" rel="noopener noreferrer">TikTok</a>
+                <a href="https://www.facebook.com/share/1F4oGDKamX/" target="_blank" rel="noopener noreferrer">Facebook</a>
+            </div>
+
+        </div>
+
+        <div class="footer-final">
+            <p>© 2026 Papelería Prisma. Todos los derechos reservados.</p>
+        </div>
+
+    </footer>
+
+    <script src="pedidos.js"></script>
+
+</body>
+</html>
