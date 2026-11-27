@@ -727,3 +727,10 @@ body {
         padding: 100%;
     }
 }
+.descripcion-producto {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.4;
+    min-height: 40px;
+    margin: 8px 0 12px;
+}
